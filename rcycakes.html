@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday!</title>
+<link href="https://fonts.googleapis.com/css2?family=Kristi&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+  }
+
+  /* First section */
+  #section1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('bg.jpg');
+    height: 100vh;
+  }
+
+  #section1 h1 {
+    font-family: 'Kristi', cursive;
+    color: #e05514;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 22px;
+    text-shadow: 0 4px 14px rgba(0,0,0,0.25);
+  }
+
+  #cake {
+    width: 500px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  #cake:hover {
+    transform: scale(1.1);
+  }
+
+  .shake {
+    animation: shake 0.5s ease;
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+  }
+
+  /* Second section */
+  #section2 {
+    display: none;
+    padding: 40px;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .letter {
+
+  font-size: 1.1rem;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: justify; /* 👈 this justifies the paragraph */
+  line-height: 1.6; /* optional — makes it easier to read */
+}
+
+  }
+
+  .photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .photos img {
+    width: 150px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
+  /* Comment section */
+  .comment-section {
+    margin-top: 30px;
+  }
+
+  .comment-section h3 {
+    color: #e05514;
+    font-family: 'Kristi', cursive;
+    font-size: 2rem;
+  }
+
+  .comment-section textarea {
+    width: 80%;
+    height: 80px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 1rem;
+    resize: none;
+    outline: none;
+    margin-bottom: 10px;
+  }
+
+  .comment-section button {
+    background-color: #e05514;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .comment-section button:hover {
+    background-color: #c04310;
+  }
+
+  /* Confetti */
+  .confetti {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: pink;
+    top: 0;
+    animation: fall 3s linear forwards;
+    border-radius: 50%;
+    opacity: 0.8;
+  }
+
+  @keyframes fall {
+    to {
+      transform: translateY(100vh) rotate(720deg);
+      opacity: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- 🎂 First Section -->
+<section id="section1">
+  <h1>Tap the cake to unlock your surprise !!! </h1>
+  <img id="cake" src="f98bc2b6c493b7b7612f9873a84316d5.gif" alt="Cake">
+</section>
+
+<!-- 💌 Second Section -->
+<section id="section2">
+  <div class="letter">
+    <h2> Happy Birthday, Rcy! </h2>
+    <p> By the time you’re reading this, I hope you’re okay and everything goes well for you today ^^
+
+Through this letter, gusto ko lang sabihin lahat ng hindi ko kayang sabihin in person kasi cringe. Grabe ka ha, napagawa mo ‘ko ng ganito. pwede na, pwede na HAHAHAHA
+
+I still remember the first time na naging magka-group tayo. You were so annoying legitz ang dami mong tanong, tapos ang hilig mo pang mang-asar. So sa isip-isip ko, “Never ko ata makakasundo ‘tong taong ‘to,” kasi I felt like sobrang opposite ng ugali natin. Pero look what happened, God made you one of my closest friends. As time went by, sa tagal na rin nating magkasama, I started to see the real you. Ito pala yung ikaw. very self-secured, you know what you’re doing, and you know what you want. You look like a cold-hearted person on the outside, pero may tinatago palang softie side and may pagka-clingy boy pa minsan HAHAHAHAHS
+
+I’m sooo happy na makilala at makita yung iba’t ibang side mo - ones not everyone gets to see. Alam kong sa buong buhay mo, glimpses pa lang yung nai-share mo sa amin, but thank you for letting me be part of it. God knows exactly what you need, and I’m so grateful that He gave you us… and He gave us you.
+
+Alam ko na hindi mo ugali mag-open up easily or to share everything that’s going on with you. You have your own ways to cope, and that’s okay. Hindi ko man alam lahat ng struggles at silent battles mo, but please don’t hesitate to ask for help, okay? Whenever life gets heavy or complicated, may mga taong nandiyan na handang makinig sa’yo and I’m one of them hehe hindi ka pabigat sa akin.
+
+Everything here on earth is temporary. Hindi ko maipapangako na sa lahat ng pagkakataon ay nandito ako(kami) para sa’yo, kasi I know that’s not possible. Pero gusto kong malaman mo na palagi kang laman ng panalangin ko. Panatag ako na kahit hindi man kami yung palaging present, si Lord naman yung laging nandiyan para sa’yo. Dumating ka man sa point kung saan hindi mo na alam ang gagawin o kung kanino ka lalapit — His arms are open wide to hold you. Hindi ka Niya pababayaan. Hindi ka man maintindihan ng iba, but He understands. He sees you, values you, and loves you… and so do I.
+
+Habang andito pa kami, please know that you’ll never have to face your battles alone. I’m willing to listen and help you in every way I can — so kung kailangan mo ulit ng hug ko, gotchu hahahahaha 🤗
+
+Remember when you asked me if it’s okay for you to be clingy with me? Alam mo, I’m not that type of person who lets people hug or touch me easily. So when I become clingy din sa’yo, when I reach out to you,  that means I trust you enough and feel safe with you. 
+
+Thank you so much, rcypots! Thank you for being a friend and a kuya to me. Palagi kong ipinagpapasalamat sa Lord na meron akong ikaw sa buhay ko. Super grateful ako sa presensya mo!
+
+I hope you’ll keep choosing to move forward in life despite everything. Keep choosing what’s good, what’s right, and what makes you genuinely happy. I’m praying for your peace of mind, happiness, and good health. 
+
+Thank you for listening to my kwentos.
+For making my days lighter.
+For always saying “G” to my “aya.”
+For being one of my sources of strength.
+
+Thank you for existing, rcy! 🤗 I'm proud of you and I’ll always be rooting for you! God bless! 
+
+More gala, road trips, and spontaneous travels with you soon. Let’s gauuuurrr! 
+    </p>
+    
+  </div>
+
+  <div class="comment-section">
+    <h3>Leave a Comment 💬</h3>
+    <textarea placeholder="Write something here..."></textarea><br>
+    <button>Send</button>
+  </div>
+</section>
+
+<script>
+const cake = document.getElementById("cake");
+const section1 = document.getElementById("section1");
+const section2 = document.getElementById("section2");
+
+cake.addEventListener("click", () => {
+  cake.classList.add("shake");
+
+  for (let i = 0; i < 30; i++) {
+    const confetti = document.createElement("div");
+    confetti.classList.add("confetti");
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.background = `hsl(${Math.random() * 360}, 70%, 70%)`;
+    confetti.style.animationDuration = (2 + Math.random() * 2) + "s";
+    document.body.appendChild(confetti);
+    setTimeout(() => confetti.remove(), 4000);
+  }
+
+  setTimeout(() => {
+    section1.style.display = "none";
+    section2.style.display = "block";
+  }, 800);
+});
+</script>
+
+</body>
+</html>
